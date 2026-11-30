@@ -1,9 +1,9 @@
 # NAME: category-media@cn
-# UPDATED: 2026-11-29 09:58:44
+# UPDATED: 2026-11-30 11:14:59
 # DOMAIN-SUFFIX: 5
 # TOTAL: 5
-DOMAIN-SUFFIX,etnet.com.cn
-DOMAIN-SUFFIX,etnetchina.com.cn
+DOMAIN-SUFFIX,cn-cdn1.skymansion.net
 DOMAIN-SUFFIX,tvbc.com.cn
 DOMAIN-SUFFIX,thetype.cloud
-DOMAIN-SUFFIX,cn-cdn1.skymansion.net
+DOMAIN-SUFFIX,etnet.com.cn
+DOMAIN-SUFFIX,etnetchina.com.cn

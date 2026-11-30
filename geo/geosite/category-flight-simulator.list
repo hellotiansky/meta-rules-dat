@@ -1,14 +1,16 @@
 # NAME: category-flight-simulator
-# UPDATED: 2026-11-29 09:58:44
+# UPDATED: 2026-11-30 11:14:59
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 77
-# TOTAL: 79
+# DOMAIN-SUFFIX: 79
+# TOTAL: 81
 DOMAIN,fsdt.virtuali.s3.amazonaws.com
 DOMAIN,flightsimulator.azureedge.net
 DOMAIN-SUFFIX,beyondatc.app
 DOMAIN-SUFFIX,beyondatc.net
 DOMAIN-SUFFIX,fsdreamteam.com
 DOMAIN-SUFFIX,virtualisoftware.com
+DOMAIN-SUFFIX,flightfactor.aero
+DOMAIN-SUFFIX,x-updater.com
 DOMAIN-SUFFIX,hifisimtech.com
 DOMAIN-SUFFIX,infiniteflight.com
 DOMAIN-SUFFIX,infiniteflight.live
