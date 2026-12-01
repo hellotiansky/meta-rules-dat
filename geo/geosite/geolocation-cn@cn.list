@@ -1,5 +1,5 @@
 # NAME: geolocation-cn@cn
-# UPDATED: 2026-11-30 11:14:59
+# UPDATED: 2026-12-01 18:51:00
 # DOMAIN: 19
 # DOMAIN-SUFFIX: 54
 # URL-REGEX: 3
@@ -23,6 +23,10 @@ DOMAIN,ntp2.tencent.com
 DOMAIN,ntp3.tencent.com
 DOMAIN,ntp4.tencent.com
 DOMAIN,ntp5.tencent.com
+DOMAIN-SUFFIX,cn.pool.ntp.org
+DOMAIN-SUFFIX,ntp.neu.edu.cn
+DOMAIN-SUFFIX,ntp.ntsc.ac.cn
+DOMAIN-SUFFIX,ntp.org.cn
 DOMAIN-SUFFIX,a2z.org.cn
 DOMAIN-SUFFIX,amazonaws.cn
 DOMAIN-SUFFIX,amazonaws.com.cn
@@ -54,10 +58,6 @@ DOMAIN-SUFFIX,mcd.cn
 DOMAIN-SUFFIX,mcdchina.net
 DOMAIN-SUFFIX,mcdonalds.com.cn
 DOMAIN-SUFFIX,starbucks.com.cn
-DOMAIN-SUFFIX,cn.pool.ntp.org
-DOMAIN-SUFFIX,ntp.neu.edu.cn
-DOMAIN-SUFFIX,ntp.ntsc.ac.cn
-DOMAIN-SUFFIX,ntp.org.cn
 DOMAIN-SUFFIX,cf-china.info
 DOMAIN-SUFFIX,cf-ns.com
 DOMAIN-SUFFIX,cf-ns.net

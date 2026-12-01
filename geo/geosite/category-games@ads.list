@@ -1,7 +1,7 @@
 # NAME: category-games@ads
-# UPDATED: 2026-11-30 11:14:59
+# UPDATED: 2026-12-01 18:51:00
 # DOMAIN-SUFFIX: 3
 # TOTAL: 3
 DOMAIN-SUFFIX,log-upload.mihoyo.com
-DOMAIN-SUFFIX,insights-collector.gog.com
 DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
+DOMAIN-SUFFIX,insights-collector.gog.com
