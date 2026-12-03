@@ -1,8 +1,8 @@
 # NAME: mailru
-# UPDATED: 2026-12-01 18:51:00
+# UPDATED: 2026-12-03 00:01:04
 # DOMAIN: 48
-# DOMAIN-SUFFIX: 252
-# TOTAL: 300
+# DOMAIN-SUFFIX: 253
+# TOTAL: 301
 DOMAIN,st-ok-pts.cdn-vk.ru
 DOMAIN,st-ok.cdn-vk.ru
 DOMAIN,1l-hit.mail.ru
@@ -83,6 +83,7 @@ DOMAIN-SUFFIX,vklive.app
 DOMAIN-SUFFIX,vkvideo.ru
 DOMAIN-SUFFIX,vkworkspace.kz
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,xn--80asgb.xn--p1ai
 DOMAIN-SUFFIX,xn--e1aigb.xn--p1ai
 DOMAIN-SUFFIX,justveryok.com
