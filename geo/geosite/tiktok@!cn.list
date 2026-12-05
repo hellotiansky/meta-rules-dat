@@ -1,8 +1,8 @@
 # NAME: tiktok@!cn
-# UPDATED: 2026-12-03 00:01:04
+# UPDATED: 2026-12-05 10:21:40
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 33
-# TOTAL: 39
+# DOMAIN-SUFFIX: 34
+# TOTAL: 40
 DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 DOMAIN,roovza-launches.appsflyersdk.com
@@ -42,3 +42,4 @@ DOMAIN-SUFFIX,tiktokcdn.com.akamaized.net
 DOMAIN-SUFFIX,tiktokcdn.com.edgesuite.net
 DOMAIN-SUFFIX,tiktokv.com.edgekey.net
 DOMAIN-SUFFIX,tiktokv.com.edgesuite.net
+DOMAIN-SUFFIX,analytics.tiktok.com
