@@ -1,5 +1,5 @@
 # NAME: epicgames@cn
-# UPDATED: 2026-12-06 10:01:51
+# UPDATED: 2026-12-07 11:08:57
 # URL-REGEX: 2
 # TOTAL: 2
 URL-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
