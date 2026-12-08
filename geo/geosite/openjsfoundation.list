@@ -1,11 +1,13 @@
 # NAME: openjsfoundation
-# UPDATED: 2026-12-07 11:08:58
+# UPDATED: 2026-12-08 12:56:02
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 11
 # TOTAL: 13
 DOMAIN,amp.akamaized.net
 DOMAIN,cdn.ampproject.org
 DOMAIN-SUFFIX,openjsf.org
+DOMAIN-SUFFIX,mochajs.org
+DOMAIN-SUFFIX,nodejs.org
 DOMAIN-SUFFIX,amp.dev
 DOMAIN-SUFFIX,ampproject.com
 DOMAIN-SUFFIX,ampproject.net
@@ -14,5 +16,3 @@ DOMAIN-SUFFIX,electronjs.org
 DOMAIN-SUFFIX,jquery.com
 DOMAIN-SUFFIX,jquerymobile.com
 DOMAIN-SUFFIX,jqueryui.com
-DOMAIN-SUFFIX,mochajs.org
-DOMAIN-SUFFIX,nodejs.org

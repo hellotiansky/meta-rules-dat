@@ -1,5 +1,5 @@
 # NAME: tencent@!cn
-# UPDATED: 2026-12-07 11:08:58
+# UPDATED: 2026-12-08 12:56:02
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 72
 # TOTAL: 73
@@ -9,6 +9,10 @@ DOMAIN-SUFFIX,tencent.com.hk
 DOMAIN-SUFFIX,wetv.vip
 DOMAIN-SUFFIX,wetvinfo.com
 DOMAIN-SUFFIX,htrace.wetvinfo.com
+DOMAIN-SUFFIX,tencentgames.com
+DOMAIN-SUFFIX,levelinfinite.com
+DOMAIN-SUFFIX,nikke-en.com
+DOMAIN-SUFFIX,webnovel.com
 DOMAIN-SUFFIX,intltencentcos.com
 DOMAIN-SUFFIX,ap-hongkong.myqcloud.com
 DOMAIN-SUFFIX,ap-singapore.myqcloud.com
@@ -72,7 +76,3 @@ DOMAIN-SUFFIX,ca.file.myqcloud.com
 DOMAIN-SUFFIX,ger.file.myqcloud.com
 DOMAIN-SUFFIX,rumt-sg.com
 DOMAIN-SUFFIX,rumt-us.com
-DOMAIN-SUFFIX,tencentgames.com
-DOMAIN-SUFFIX,levelinfinite.com
-DOMAIN-SUFFIX,nikke-en.com
-DOMAIN-SUFFIX,webnovel.com
