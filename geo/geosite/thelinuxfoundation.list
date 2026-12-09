@@ -1,5 +1,5 @@
 # NAME: thelinuxfoundation
-# UPDATED: 2026-12-08 12:56:02
+# UPDATED: 2026-12-09 14:27:11
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 15
 # TOTAL: 17
@@ -7,11 +7,7 @@ DOMAIN,amp.akamaized.net
 DOMAIN,cdn.ampproject.org
 DOMAIN-SUFFIX,lfai.foundation
 DOMAIN-SUFFIX,linuxfoundation.org
-DOMAIN-SUFFIX,kernel.org
-DOMAIN-SUFFIX,linux.org
 DOMAIN-SUFFIX,openjsf.org
-DOMAIN-SUFFIX,mochajs.org
-DOMAIN-SUFFIX,nodejs.org
 DOMAIN-SUFFIX,amp.dev
 DOMAIN-SUFFIX,ampproject.com
 DOMAIN-SUFFIX,ampproject.net
@@ -20,3 +16,7 @@ DOMAIN-SUFFIX,electronjs.org
 DOMAIN-SUFFIX,jquery.com
 DOMAIN-SUFFIX,jquerymobile.com
 DOMAIN-SUFFIX,jqueryui.com
+DOMAIN-SUFFIX,mochajs.org
+DOMAIN-SUFFIX,nodejs.org
+DOMAIN-SUFFIX,kernel.org
+DOMAIN-SUFFIX,linux.org
