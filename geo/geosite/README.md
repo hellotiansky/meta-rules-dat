@@ -1,6 +1,6 @@
 # GeoSite 规则列表
 
-> 自动生成于 2026-12-09 14:27:11  |  共 **2038** 个规则
+> 自动生成于 2026-12-10 16:32:38  |  共 **2039** 个规则
 
 ## 使用说明
 
@@ -1504,6 +1504,7 @@
 | `qimao` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qimao.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qimao.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qimao.srs) |
 | `qingcloud` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qingcloud.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qingcloud.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qingcloud.srs) |
 | `qingtingfm` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qingtingfm.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qingtingfm.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qingtingfm.srs) |
+| `qingtingfm@ads` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qingtingfm%40ads.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qingtingfm%40ads.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qingtingfm%40ads.srs) |
 | `qiniu` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qiniu.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qiniu.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qiniu.srs) |
 | `qixin` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qixin.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qixin.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qixin.srs) |
 | `qnap` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qnap.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qnap.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/qnap.srs) |

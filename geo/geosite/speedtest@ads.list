@@ -1,5 +1,5 @@
 # NAME: speedtest@ads
-# UPDATED: 2026-12-09 14:27:11
+# UPDATED: 2026-12-10 16:32:38
 # URL-REGEX: 1
 # TOTAL: 1
 URL-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
