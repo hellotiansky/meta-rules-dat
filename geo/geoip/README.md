@@ -1,6 +1,6 @@
 # GeoIP 规则列表
 
-> 自动生成于 2026-12-11 17:47:36  |  共 **260** 个规则
+> 自动生成于 2026-12-12 16:39:58  |  共 **261** 个规则
 
 ## 使用说明
 
@@ -63,6 +63,7 @@
 | `cloudfront` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cloudfront.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cloudfront.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cloudfront.srs) |
 | `cm` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cm.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cm.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cm.srs) |
 | `cn` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cn.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cn.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cn.srs) |
+| `cn-without-bgp` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cn-without-bgp.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cn-without-bgp.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cn-without-bgp.srs) |
 | `co` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/co.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/co.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/co.srs) |
 | `cr` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cr.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cr.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cr.srs) |
 | `cu` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cu.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cu.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geoip/cu.srs) |
