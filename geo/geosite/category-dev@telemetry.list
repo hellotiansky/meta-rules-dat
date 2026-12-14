@@ -1,8 +1,10 @@
 # NAME: category-dev@telemetry
-# UPDATED: 2026-12-13 15:42:28
+# UPDATED: 2026-12-14 17:00:13
 # DOMAIN: 9
 # DOMAIN-SUFFIX: 5
 # TOTAL: 14
+DOMAIN,copilot-telemetry-service.githubusercontent.com
+DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,rt.services.visualstudio.com
 DOMAIN,crashlyticsreports-pa.googleapis.com
@@ -10,10 +12,8 @@ DOMAIN,firebase-settings.crashlytics.com
 DOMAIN,firebaselogging-pa.googleapis.com
 DOMAIN,firebaselogging.googleapis.com
 DOMAIN,update.crashlytics.com
-DOMAIN,copilot-telemetry-service.githubusercontent.com
-DOMAIN,copilot-telemetry.githubusercontent.com
+DOMAIN-SUFFIX,cafe.github.com
+DOMAIN-SUFFIX,collector.github.com
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,perf.cloud.unity3d.com
 DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
-DOMAIN-SUFFIX,cafe.github.com
-DOMAIN-SUFFIX,collector.github.com
