@@ -1,5 +1,5 @@
 # NAME: okaapps@cn
-# UPDATED: 2026-12-14 17:00:13
-# URL-REGEX: 1
+# UPDATED: 2026-12-15 21:21:12
+# DOMAIN-SUFFIX: 1
 # TOTAL: 1
-URL-REGEX,^(.+\.)*zh\.okaapps\.com$
+DOMAIN-SUFFIX,zh.okaapps.com

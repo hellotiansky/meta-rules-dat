@@ -1,8 +1,8 @@
 # NAME: category-ip-geo-detect
-# UPDATED: 2026-12-14 17:00:13
-# DOMAIN: 120
+# UPDATED: 2026-12-15 21:21:11
+# DOMAIN: 121
 # DOMAIN-SUFFIX: 1583
-# TOTAL: 1703
+# TOTAL: 1704
 DOMAIN,2ip.kamensky-lab.ru
 DOMAIN,2ip.telecom24.link
 DOMAIN,am.i.mullvad.net
@@ -108,6 +108,7 @@ DOMAIN,myip.sdu.dk
 DOMAIN,myip.serverplus.tw
 DOMAIN,myip.telespex.com
 DOMAIN,myip.valkos.by
+DOMAIN,stat.ripe.net
 DOMAIN,twojeip.wp.pl
 DOMAIN,v6ip.mail.ru
 DOMAIN,whatismyip.akamai.com

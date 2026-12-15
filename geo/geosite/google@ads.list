@@ -1,8 +1,8 @@
 # NAME: google@ads
-# UPDATED: 2026-12-14 17:00:13
+# UPDATED: 2026-12-15 21:21:11
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 53
-# TOTAL: 54
+# DOMAIN-SUFFIX: 54
+# TOTAL: 55
 DOMAIN,analytics.google.com
 DOMAIN-SUFFIX,2mdn-cn.net
 DOMAIN-SUFFIX,2mdn.net
@@ -28,6 +28,7 @@ DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,fcmatch.google.com
 DOMAIN-SUFFIX,google-analytics-cn.com
 DOMAIN-SUFFIX,google-analytics.com

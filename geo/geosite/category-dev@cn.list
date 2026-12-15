@@ -1,5 +1,5 @@
 # NAME: category-dev@cn
-# UPDATED: 2026-12-14 17:00:13
+# UPDATED: 2026-12-15 21:21:11
 # DOMAIN: 16
 # DOMAIN-SUFFIX: 9
 # TOTAL: 25
@@ -13,9 +13,9 @@ DOMAIN,cdn-cn1.apple-mapkit.com
 DOMAIN,cdn-cn2.apple-mapkit.com
 DOMAIN,cdn-cn3.apple-mapkit.com
 DOMAIN,cdn-cn4.apple-mapkit.com
+DOMAIN,cdn.ampproject.org
 DOMAIN,download.visualstudio.microsoft.com
 DOMAIN,vscode.download.prss.microsoft.com
-DOMAIN,cdn.ampproject.org
 DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN,firebase-settings.crashlytics.com
 DOMAIN,update.crashlytics.com
