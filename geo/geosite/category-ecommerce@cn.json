@@ -3,7 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
-        "muji.com.cn",
+        "miniso.cn",
+        "minisohome.cn",
+        "minsio.cn",
         "just-do-it.cn",
         "nike-shox.cn",
         "nike.cn",
@@ -25,6 +27,14 @@
         "nikerunning.com.cn",
         "nikestore.cn",
         "walmart.cn",
+        "adidas.cn",
+        "adidas.com.cn",
+        "adidasspecialtysports.cn",
+        "bestbuy.cn",
+        "bestbuy.com.cn",
+        "magnoliaav.com.cn",
+        "shopee.cn",
+        "shopeesz.com",
         "adcommerce.cn",
         "appforebay.cn",
         "connectcommerce.cn",
@@ -62,27 +72,17 @@
         "kijijidns.com.cn",
         "mobileinternational.com.cn",
         "terapeak.cn",
+        "gucci.cn",
+        "muji.com.cn",
+        "booking.cn",
         "farfetch.cn",
         "farfetch.com.cn",
         "farfetch.net.cn",
         "hm.com.cn",
-        "gucci.cn",
-        "miniso.cn",
-        "minisohome.cn",
-        "minsio.cn",
-        "adidas.cn",
-        "adidas.com.cn",
-        "adidasspecialtysports.cn",
-        "bestbuy.cn",
-        "bestbuy.com.cn",
-        "magnoliaav.com.cn",
-        "shopee.cn",
-        "shopeesz.com",
         "ikea.cn",
         "ingka-dt.cn",
         "ingka-internal.cn",
-        "ingka-system.cn",
-        "booking.cn"
+        "ingka-system.cn"
       ]
     }
   ]
