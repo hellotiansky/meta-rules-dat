@@ -1,9 +1,9 @@
 # NAME: category-entertainment@telemetry
-# UPDATED: 2026-12-16 13:16:11
+# UPDATED: 2026-12-17 08:09:59
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 2
 # TOTAL: 4
-DOMAIN,disney.my.sentry.io
 DOMAIN,sentry.ppy.sh
+DOMAIN,disney.my.sentry.io
 DOMAIN-SUFFIX,insights-collector.gog.com
 DOMAIN-SUFFIX,log-upload-os.hoyoverse.com

@@ -111,16 +111,10 @@
         "osmfoundation.org",
         "stateofthemap.com",
         "stateofthemap.org",
-        "rolfoundation.org",
-        "rolsociety.org",
         "ccstatic.org",
         "creativecommons.org",
         "creativecommons.engineering",
         "licensebuttons.net",
-        "emojipedia.org",
-        "worldemojiawards.com",
-        "worldemojiday.com",
-        "xn--yt8h.la",
         "f-dro1d.org",
         "f-droid.com",
         "f-droid.org",
@@ -135,7 +129,13 @@
         "musicbrainz.org",
         "paskoocheh.com",
         "ppy.sh",
-        "csis.org"
+        "rolfoundation.org",
+        "rolsociety.org",
+        "csis.org",
+        "emojipedia.org",
+        "worldemojiawards.com",
+        "worldemojiday.com",
+        "xn--yt8h.la"
       ]
     }
   ]
