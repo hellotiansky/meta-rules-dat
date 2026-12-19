@@ -1,10 +1,10 @@
 # NAME: geolocation-cn@telemetry
-# UPDATED: 2026-12-17 08:09:59
+# UPDATED: 2026-12-19 07:35:04
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
-DOMAIN-SUFFIX,meitustat.com
-DOMAIN-SUFFIX,shuqistat.com
 DOMAIN-SUFFIX,cloudflareinsights-cn.com
+DOMAIN-SUFFIX,shuqistat.com
+DOMAIN-SUFFIX,meitustat.com
 DOMAIN-SUFFIX,base.api.my7v.com
 DOMAIN-SUFFIX,dc-conf-o.api.leiniao.com
 DOMAIN-SUFFIX,dc-conf-t.api.leiniao.com
