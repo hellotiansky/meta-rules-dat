@@ -1,8 +1,8 @@
 # NAME: category-ads-and-telemetry@!cn
-# UPDATED: 2026-12-19 07:35:04
+# UPDATED: 2026-12-20 07:44:10
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
-DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,dt.dbankcloud.ru
 DOMAIN-SUFFIX,htrace.wetvinfo.com
+DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,htrace.wetvinfo.com

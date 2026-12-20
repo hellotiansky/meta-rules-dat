@@ -1,6 +1,6 @@
 # GeoSite 规则列表
 
-> 自动生成于 2026-12-19 07:35:05  |  共 **2039** 个规则
+> 自动生成于 2026-12-20 07:44:10  |  共 **2040** 个规则
 
 ## 使用说明
 
@@ -901,6 +901,7 @@
 | `googlefcm` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/googlefcm.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/googlefcm.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/googlefcm.srs) |
 | `googlefcm@!cn` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/googlefcm%40!cn.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/googlefcm%40!cn.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/googlefcm%40!cn.srs) |
 | `goproxy` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/goproxy.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/goproxy.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/goproxy.srs) |
+| `goqsystem` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/goqsystem.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/goqsystem.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/goqsystem.srs) |
 | `gracg` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/gracg.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/gracg.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/gracg.srs) |
 | `grafanalabs` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/grafanalabs.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/grafanalabs.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/grafanalabs.srs) |
 | `grapheneos` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/grapheneos.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/grapheneos.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/grapheneos.srs) |
