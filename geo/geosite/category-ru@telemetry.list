@@ -1,5 +1,5 @@
 # NAME: category-ru@telemetry
-# UPDATED: 2026-12-20 07:44:10
+# UPDATED: 2026-12-21 08:33:37
 # DOMAIN: 33
 # DOMAIN-SUFFIX: 18
 # TOTAL: 51
@@ -8,10 +8,15 @@ DOMAIN,log.strm.yandex.ru
 DOMAIN,mc.yandex.com
 DOMAIN,mc.yandex.net
 DOMAIN,mc.yango.com
+DOMAIN,analytics-stage.wildberries.ru
+DOMAIN,analytics.wildberries.ru
+DOMAIN,marketplace-sentry.wb.ru
+DOMAIN,sentry.wb.ru
+DOMAIN,web-analytics.wildberries.ru
+DOMAIN,stats.avito.ru
+DOMAIN,sentry.ozon.ru
 DOMAIN,metrika.kontur.ru
 DOMAIN,sentry.kontur.host
-DOMAIN,sentry.mindbox.ru
-DOMAIN,sentry.popmechanic.ru
 DOMAIN,sentry-ng.g.smailru.net
 DOMAIN,srch-telemeter10.g.smailru.net
 DOMAIN,sentry.dev-my.com
@@ -27,15 +32,10 @@ DOMAIN,error-tracking.megamarket.tech
 DOMAIN,metrics.21-school.ru
 DOMAIN,sentry.sberauto.com
 DOMAIN,tracing-http.megamarket.tech
-DOMAIN,stats.avito.ru
-DOMAIN,sentry.ozon.ru
-DOMAIN,analytics-stage.wildberries.ru
-DOMAIN,analytics.wildberries.ru
-DOMAIN,marketplace-sentry.wb.ru
-DOMAIN,sentry.wb.ru
-DOMAIN,web-analytics.wildberries.ru
-DOMAIN,sentry.iptv.rt.ru
 DOMAIN,sentry.x5.ru
+DOMAIN,sentry.iptv.rt.ru
+DOMAIN,sentry.mindbox.ru
+DOMAIN,sentry.popmechanic.ru
 DOMAIN-SUFFIX,appmetrica.yandex.com
 DOMAIN-SUFFIX,appmetrica.yandex.net
 DOMAIN-SUFFIX,appmetrica.yandex.ru

@@ -1,6 +1,6 @@
 # GeoSite 规则列表
 
-> 自动生成于 2026-12-20 07:44:10  |  共 **2040** 个规则
+> 自动生成于 2026-12-21 08:33:37  |  共 **2041** 个规则
 
 ## 使用说明
 
@@ -1289,6 +1289,7 @@
 | `mozilla` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mozilla.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mozilla.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mozilla.srs) |
 | `mozilla@ads` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mozilla%40ads.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mozilla%40ads.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mozilla%40ads.srs) |
 | `mozilla@telemetry` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mozilla%40telemetry.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mozilla%40telemetry.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mozilla%40telemetry.srs) |
+| `mrbeast` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mrbeast.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mrbeast.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/mrbeast.srs) |
 | `msi` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/msi.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/msi.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/msi.srs) |
 | `msn` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/msn.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/msn.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/msn.srs) |
 | `msn@ads` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/msn%40ads.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/msn%40ads.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/msn%40ads.srs) |
