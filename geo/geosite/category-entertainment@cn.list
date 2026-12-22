@@ -1,15 +1,15 @@
 # NAME: category-entertainment@cn
-# UPDATED: 2026-12-21 08:33:37
+# UPDATED: 2026-12-22 08:35:44
 # DOMAIN: 63
 # DOMAIN-SUFFIX: 42
 # URL-REGEX: 2
 # TOTAL: 107
-DOMAIN,gog.qtlglb.com
+DOMAIN,amp-api.podcasts.apple.com
+DOMAIN,podcasts.apple.com
 DOMAIN,alibaba.cdn.steampipe.steamcontent.com
 DOMAIN,lv.queniujq.cn
 DOMAIN,xz.pphimalayanrt.com
-DOMAIN,amp-api.podcasts.apple.com
-DOMAIN,podcasts.apple.com
+DOMAIN,gog.qtlglb.com
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN,aod-ssl.itunes.apple.com
@@ -67,10 +67,12 @@ DOMAIN,music.apple.com
 DOMAIN,musicstatus.music.apple.com
 DOMAIN,play.music.apple.com
 DOMAIN,speedysub.music.apple.com
-DOMAIN-SUFFIX,shanghaidisneyresort.com
 DOMAIN-SUFFIX,amazonprimevideo.cn
 DOMAIN-SUFFIX,amazonprimevideo.com.cn
-DOMAIN-SUFFIX,bluearchive-cn.com
+DOMAIN-SUFFIX,ggpht.cn
+DOMAIN-SUFFIX,shanghaidisneyresort.com
+DOMAIN-SUFFIX,leagueoflegends.cn
+DOMAIN-SUFFIX,lpl.com.cn
 DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-SUFFIX,csgo.com.cn
@@ -88,6 +90,8 @@ DOMAIN-SUFFIX,steamstatic.com.8686c.com
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,gstore.val.manlaxy.com
 DOMAIN-SUFFIX,xboxlive.cn
+DOMAIN-SUFFIX,yostar.cn
+DOMAIN-SUFFIX,bluearchive-cn.com
 DOMAIN-SUFFIX,legendofzelda.cn
 DOMAIN-SUFFIX,legendofzelda.com.cn
 DOMAIN-SUFFIX,miitomo.com.cn
@@ -100,10 +104,6 @@ DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
 DOMAIN-SUFFIX,mariokart.cn
 DOMAIN-SUFFIX,mariokart.com.cn
 DOMAIN-SUFFIX,supermariobros.com.cn
-DOMAIN-SUFFIX,yostar.cn
-DOMAIN-SUFFIX,leagueoflegends.cn
-DOMAIN-SUFFIX,lpl.com.cn
-DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,apple-itunes.cn
 DOMAIN-SUFFIX,itunes-apple.cn
 DOMAIN-SUFFIX,itunesapple.cn
