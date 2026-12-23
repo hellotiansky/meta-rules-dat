@@ -1,5 +1,5 @@
 # NAME: category-anticensorship
-# UPDATED: 2026-12-22 08:35:44
+# UPDATED: 2026-12-23 08:28:32
 # DOMAIN: 6
 # DOMAIN-SUFFIX: 122
 # TOTAL: 128
@@ -97,19 +97,12 @@ DOMAIN-SUFFIX,ipfs.tech
 DOMAIN-SUFFIX,ceno.app
 DOMAIN-SUFFIX,censorship.no
 DOMAIN-SUFFIX,epicbrowser.com
-DOMAIN-SUFFIX,haveibeenpwned.com
-DOMAIN-SUFFIX,v2fly.org
-DOMAIN-SUFFIX,v2ray.cool
-DOMAIN-SUFFIX,v2ray.com
+DOMAIN-SUFFIX,applecensorship.com
 DOMAIN-SUFFIX,torproject.org
 DOMAIN-SUFFIX,softether-download.com
-DOMAIN-SUFFIX,pwnedpasswords.com
-DOMAIN-SUFFIX,getlantern.org
-DOMAIN-SUFFIX,lantern.io
-DOMAIN-SUFFIX,paskoocheh.com
-DOMAIN-SUFFIX,citizenlab.ca
+DOMAIN-SUFFIX,softether.org
 DOMAIN-SUFFIX,citizenlab.org
-DOMAIN-SUFFIX,applecensorship.com
+DOMAIN-SUFFIX,citizenlab.ca
 DOMAIN-SUFFIX,freebrowser.org
 DOMAIN-SUFFIX,freewechat.com
 DOMAIN-SUFFIX,freeweibo.com
@@ -121,7 +114,14 @@ DOMAIN-SUFFIX,greatfirevpn.com
 DOMAIN-SUFFIX,manyvoices.news
 DOMAIN-SUFFIX,pao-pao.net
 DOMAIN-SUFFIX,wikiunblocked.org
-DOMAIN-SUFFIX,softether.org
+DOMAIN-SUFFIX,haveibeenpwned.com
+DOMAIN-SUFFIX,pwnedpasswords.com
+DOMAIN-SUFFIX,getlantern.org
+DOMAIN-SUFFIX,lantern.io
+DOMAIN-SUFFIX,paskoocheh.com
+DOMAIN-SUFFIX,v2ray.com
+DOMAIN-SUFFIX,v2ray.cool
+DOMAIN-SUFFIX,v2fly.org
 DOMAIN-SUFFIX,ipfs.eternum.io
 DOMAIN-SUFFIX,ipfs.lain.la
 DOMAIN-SUFFIX,ipfs.fleek.co
