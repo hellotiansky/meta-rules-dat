@@ -1,6 +1,6 @@
 # NAME: category-finance@telemetry
-# UPDATED: 2026-12-23 08:28:32
+# UPDATED: 2026-12-24 08:27:54
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
-DOMAIN-SUFFIX,paypalbeacon.com
 DOMAIN-SUFFIX,clickstream.sberbank.ru
+DOMAIN-SUFFIX,paypalbeacon.com

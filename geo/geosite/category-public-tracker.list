@@ -1,8 +1,8 @@
 # NAME: category-public-tracker
-# UPDATED: 2026-12-23 08:28:31
-# DOMAIN: 190
+# UPDATED: 2026-12-24 08:27:54
+# DOMAIN: 197
 # DOMAIN-SUFFIX: 72
-# TOTAL: 262
+# TOTAL: 269
 DOMAIN,0d.kebhana.mx
 DOMAIN,1337.abcvg.info
 DOMAIN,60-fps.org
@@ -193,6 +193,13 @@ DOMAIN,tracker.zum.bi
 DOMAIN,ttk2.nbaonlineservice.com
 DOMAIN,udp-tracker.shittyurl.org
 DOMAIN,xtremewrestlingtorrents.net
+DOMAIN,dht.ftorrent.com
+DOMAIN,dht.libtorrent.org
+DOMAIN,dht.transmissionbt.com
+DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
+DOMAIN,router.bittorrent.com
+DOMAIN,router.bt.ouinet.work
+DOMAIN,router.utorrent.com
 DOMAIN-SUFFIX,nyaatracker.com
 DOMAIN-SUFFIX,ohys.net
 DOMAIN-SUFFIX,213891.xyz
