@@ -1,5 +1,5 @@
 # NAME: category-mooc-cn
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 8
 # TOTAL: 11
@@ -10,7 +10,7 @@ DOMAIN-SUFFIX,chinesemooc.org
 DOMAIN-SUFFIX,cnmooc.org
 DOMAIN-SUFFIX,icourse163.org
 DOMAIN-SUFFIX,icourses.cn
+DOMAIN-SUFFIX,icve.com.cn
 DOMAIN-SUFFIX,mooc.cn
 DOMAIN-SUFFIX,openlearning.com
 DOMAIN-SUFFIX,pmphmooc.com
-DOMAIN-SUFFIX,icve.com.cn

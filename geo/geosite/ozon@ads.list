@@ -1,5 +1,5 @@
 # NAME: ozon@ads
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN: 18
 # TOTAL: 18
 DOMAIN,ad.ozone.ru
@@ -14,9 +14,9 @@ DOMAIN,prodvizhenie-adv.ozon.ru
 DOMAIN,questions-adv.ozon.ru
 DOMAIN,sentry.ozon.ru
 DOMAIN,xapi.ozon.by
-DOMAIN,xapi.ozon.com
 DOMAIN,xapi.ozon.com.by
 DOMAIN,xapi.ozon.com.kz
+DOMAIN,xapi.ozon.com
 DOMAIN,xapi.ozon.kz
 DOMAIN,xapi.ozon.ru
 DOMAIN,xapi.ozonru.me

@@ -1,12 +1,12 @@
 # NAME: hikvision
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 8
 # TOTAL: 8
+DOMAIN-SUFFIX,eziot.com
+DOMAIN-SUFFIX,ezviz.com
 DOMAIN-SUFFIX,hik-cloud.com
 DOMAIN-SUFFIX,hik-express.com
 DOMAIN-SUFFIX,hikiot.com
 DOMAIN-SUFFIX,hikmall.com
 DOMAIN-SUFFIX,hikvision.com
-DOMAIN-SUFFIX,eziot.com
-DOMAIN-SUFFIX,ezviz.com
 DOMAIN-SUFFIX,ys7.com

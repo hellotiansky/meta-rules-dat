@@ -1,10 +1,10 @@
 # NAME: sci-hub
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
-DOMAIN-SUFFIX,sci-hub.se
 DOMAIN-SUFFIX,sci-hub.ee
-DOMAIN-SUFFIX,sci-hub.st
 DOMAIN-SUFFIX,sci-hub.it.nf
 DOMAIN-SUFFIX,sci-hub.mksa.top
+DOMAIN-SUFFIX,sci-hub.se
+DOMAIN-SUFFIX,sci-hub.st
 DOMAIN-SUFFIX,sci.hubg.org

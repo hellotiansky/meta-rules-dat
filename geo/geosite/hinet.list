@@ -1,10 +1,10 @@
 # NAME: hinet
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
-DOMAIN-SUFFIX,emome.net
-DOMAIN-SUFFIX,hinet.net
-DOMAIN-SUFFIX,xuite.net
 DOMAIN-SUFFIX,cht.com.tw
 DOMAIN-SUFFIX,chtf.org.tw
+DOMAIN-SUFFIX,emome.net
 DOMAIN-SUFFIX,gtlsca.nat.gov.tw
+DOMAIN-SUFFIX,hinet.net
+DOMAIN-SUFFIX,xuite.net

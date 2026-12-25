@@ -1,5 +1,5 @@
 # NAME: category-public-tracker
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN: 197
 # DOMAIN-SUFFIX: 72
 # TOTAL: 269
@@ -25,6 +25,10 @@ DOMAIN,bttracker.debian.org
 DOMAIN,chihaya.toss.li
 DOMAIN,data-bg.net
 DOMAIN,dht.bt251.com
+DOMAIN,dht.ftorrent.com
+DOMAIN,dht.libtorrent.org
+DOMAIN,dht.transmissionbt.com
+DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
 DOMAIN,evan.im
 DOMAIN,exodus.desync.com
 DOMAIN,glotorrents.pw
@@ -63,6 +67,9 @@ DOMAIN,retracker.spark-rostov.ru
 DOMAIN,retracker.telecom.by
 DOMAIN,retracker.x2k.ru
 DOMAIN,retracker01-msk-virt.corbina.net
+DOMAIN,router.bittorrent.com
+DOMAIN,router.bt.ouinet.work
+DOMAIN,router.utorrent.com
 DOMAIN,seedpeer.net
 DOMAIN,share.hkg-fansub.info
 DOMAIN,su-data.com
@@ -193,22 +200,15 @@ DOMAIN,tracker.zum.bi
 DOMAIN,ttk2.nbaonlineservice.com
 DOMAIN,udp-tracker.shittyurl.org
 DOMAIN,xtremewrestlingtorrents.net
-DOMAIN,dht.ftorrent.com
-DOMAIN,dht.libtorrent.org
-DOMAIN,dht.transmissionbt.com
-DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
-DOMAIN,router.bittorrent.com
-DOMAIN,router.bt.ouinet.work
-DOMAIN,router.utorrent.com
-DOMAIN-SUFFIX,nyaatracker.com
-DOMAIN-SUFFIX,ohys.net
+DOMAIN-SUFFIX,004430.xyz
+DOMAIN-SUFFIX,0123456789nonexistent.com
 DOMAIN-SUFFIX,213891.xyz
 DOMAIN-SUFFIX,adgk.net
 DOMAIN-SUFFIX,all4nothin.net
 DOMAIN-SUFFIX,anirena.com
 DOMAIN-SUFFIX,arabp2p.net
 DOMAIN-SUFFIX,augrains.com
-DOMAIN-SUFFIX,nnm-club.cc
+DOMAIN-SUFFIX,bit-hdtv.com
 DOMAIN-SUFFIX,bitseduce.com
 DOMAIN-SUFFIX,biztorrents.com
 DOMAIN-SUFFIX,blackcats-games.net
@@ -225,7 +225,7 @@ DOMAIN-SUFFIX,explodie.org
 DOMAIN-SUFFIX,freerainbowtables.com
 DOMAIN-SUFFIX,funfile.org
 DOMAIN-SUFFIX,gbitt.info
-DOMAIN-SUFFIX,004430.xyz
+DOMAIN-SUFFIX,genesis-sp.org
 DOMAIN-SUFFIX,itrus.su
 DOMAIN-SUFFIX,itzmx.com
 DOMAIN-SUFFIX,lain.moscow
@@ -234,10 +234,10 @@ DOMAIN-SUFFIX,leet-tracker.moe
 DOMAIN-SUFFIX,legittorrents.info
 DOMAIN-SUFFIX,mvgroup.org
 DOMAIN-SUFFIX,mywaifu.best
-DOMAIN-SUFFIX,bit-hdtv.com
-DOMAIN-SUFFIX,0123456789nonexistent.com
-DOMAIN-SUFFIX,genesis-sp.org
+DOMAIN-SUFFIX,nnm-club.cc
 DOMAIN-SUFFIX,nnm-club.info
+DOMAIN-SUFFIX,nyaatracker.com
+DOMAIN-SUFFIX,ohys.net
 DOMAIN-SUFFIX,ololosh.space
 DOMAIN-SUFFIX,opentracker.xyz
 DOMAIN-SUFFIX,opentrackr.org
@@ -255,10 +255,14 @@ DOMAIN-SUFFIX,t-ru.org
 DOMAIN-SUFFIX,theplace.bz
 DOMAIN-SUFFIX,therarbg.to
 DOMAIN-SUFFIX,thetradersden.org
+DOMAIN-SUFFIX,torrent.eu.org
 DOMAIN-SUFFIX,torrentonline.cc
 DOMAIN-SUFFIX,torrentsmd.me
 DOMAIN-SUFFIX,torrentsnipe.info
 DOMAIN-SUFFIX,tracker.bz
+DOMAIN-SUFFIX,tracker.eu.org
+DOMAIN-SUFFIX,tracker.nyaa.net
+DOMAIN-SUFFIX,tracker.okade.pro
 DOMAIN-SUFFIX,tracker810.xyz
 DOMAIN-SUFFIX,tracktor.in
 DOMAIN-SUFFIX,tribalmixes.com
@@ -268,7 +272,3 @@ DOMAIN-SUFFIX,xwt-classics.net
 DOMAIN-SUFFIX,zer0day.ch
 DOMAIN-SUFFIX,zhuqiy.com
 DOMAIN-SUFFIX,zone-torrent.net
-DOMAIN-SUFFIX,torrent.eu.org
-DOMAIN-SUFFIX,tracker.eu.org
-DOMAIN-SUFFIX,tracker.nyaa.net
-DOMAIN-SUFFIX,tracker.okade.pro

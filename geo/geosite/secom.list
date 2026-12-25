@@ -1,7 +1,7 @@
 # NAME: secom
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 3
 # TOTAL: 3
-DOMAIN-SUFFIX,secomtrust.net
-DOMAIN-SUFFIX,secom.co.jp
 DOMAIN-SUFFIX,managedpki.ne.jp
+DOMAIN-SUFFIX,secom.co.jp
+DOMAIN-SUFFIX,secomtrust.net

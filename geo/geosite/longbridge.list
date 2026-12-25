@@ -1,7 +1,9 @@
 # NAME: longbridge
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
+DOMAIN-SUFFIX,lbctrl.com
+DOMAIN-SUFFIX,lbkrs.com
 DOMAIN-SUFFIX,longbridge.cloud
 DOMAIN-SUFFIX,longbridge.cn
 DOMAIN-SUFFIX,longbridge.com
@@ -11,6 +13,4 @@ DOMAIN-SUFFIX,longbridge.sg
 DOMAIN-SUFFIX,longbridgeapp.com
 DOMAIN-SUFFIX,longbridgehk.com
 DOMAIN-SUFFIX,longportapp.com
-DOMAIN-SUFFIX,lbctrl.com
-DOMAIN-SUFFIX,lbkrs.com
 DOMAIN-SUFFIX,wbrks.com

@@ -1,5 +1,5 @@
 # NAME: baidu@ads
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN-SUFFIX: 50
 # TOTAL: 50
 DOMAIN-SUFFIX,adscdn.baidu.com
@@ -34,9 +34,9 @@ DOMAIN-SUFFIX,imgstat.baidu.com
 DOMAIN-SUFFIX,iwanad.baidu.com
 DOMAIN-SUFFIX,miaowu.baidu.com
 DOMAIN-SUFFIX,mipcache.bdstatic.com
-DOMAIN-SUFFIX,mobads.baidu.com
 DOMAIN-SUFFIX,mobads-logs.baidu.com
 DOMAIN-SUFFIX,mobads-pre-config.cdn.bcebos.com
+DOMAIN-SUFFIX,mobads.baidu.com
 DOMAIN-SUFFIX,mountain.zhidao.baidu.com
 DOMAIN-SUFFIX,nsclick.baidu.com
 DOMAIN-SUFFIX,nsclickvideo.baidu.com

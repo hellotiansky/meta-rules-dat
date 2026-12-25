@@ -1,10 +1,10 @@
 # NAME: canva
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
+DOMAIN-SUFFIX,affinity-beta.s3.amazonaws.com
+DOMAIN-SUFFIX,affinity-lessons.s3.amazonaws.com
+DOMAIN-SUFFIX,affinity.api.serifservices.com
 DOMAIN-SUFFIX,affinity.studio
 DOMAIN-SUFFIX,canva.com
 DOMAIN-SUFFIX,canvastatus.com
-DOMAIN-SUFFIX,affinity.api.serifservices.com
-DOMAIN-SUFFIX,affinity-beta.s3.amazonaws.com
-DOMAIN-SUFFIX,affinity-lessons.s3.amazonaws.com

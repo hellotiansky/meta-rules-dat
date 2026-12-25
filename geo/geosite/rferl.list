@@ -1,8 +1,7 @@
 # NAME: rferl
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 30
 # TOTAL: 30
-DOMAIN-SUFFIX,rferl.org
 DOMAIN-SUFFIX,azadiradio.com
 DOMAIN-SUFFIX,azadliq.org
 DOMAIN-SUFFIX,azathabar.com
@@ -25,6 +24,7 @@ DOMAIN-SUFFIX,radiofarda.com
 DOMAIN-SUFFIX,radiomarsho.com
 DOMAIN-SUFFIX,radiosvoboda.org
 DOMAIN-SUFFIX,radiotavisupleba.ge
+DOMAIN-SUFFIX,rferl.org
 DOMAIN-SUFFIX,severreal.org
 DOMAIN-SUFFIX,sibreal.org
 DOMAIN-SUFFIX,slobodnaevropa.mk

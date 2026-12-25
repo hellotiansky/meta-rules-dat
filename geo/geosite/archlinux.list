@@ -1,10 +1,10 @@
 # NAME: archlinux
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
 DOMAIN-SUFFIX,archlinux.de
 DOMAIN-SUFFIX,archlinux.org
 DOMAIN-SUFFIX,archlinux.page
 DOMAIN-SUFFIX,archlinuxarm.org
-DOMAIN-SUFFIX,pkgbuild.com
 DOMAIN-SUFFIX,archlinuxcn.org
+DOMAIN-SUFFIX,pkgbuild.com

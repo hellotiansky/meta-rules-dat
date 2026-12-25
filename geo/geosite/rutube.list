@@ -1,8 +1,8 @@
 # NAME: rutube
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
-DOMAIN-SUFFIX,rutube.ru
-DOMAIN-SUFFIX,rutubelist.ru
 DOMAIN-SUFFIX,rtbcdn.ru
+DOMAIN-SUFFIX,rutube.ru
 DOMAIN-SUFFIX,rutube.sport
+DOMAIN-SUFFIX,rutubelist.ru

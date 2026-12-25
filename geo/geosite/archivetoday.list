@@ -1,11 +1,11 @@
 # NAME: archivetoday
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
-DOMAIN-SUFFIX,archive.today
 DOMAIN-SUFFIX,archive.fo
 DOMAIN-SUFFIX,archive.is
 DOMAIN-SUFFIX,archive.li
 DOMAIN-SUFFIX,archive.md
 DOMAIN-SUFFIX,archive.ph
+DOMAIN-SUFFIX,archive.today
 DOMAIN-SUFFIX,archive.vn

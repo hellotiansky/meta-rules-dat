@@ -1,9 +1,10 @@
 # NAME: xhamster
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 18
 # TOTAL: 19
 DOMAIN,widgets.stripst.com
+DOMAIN-SUFFIX,collector.xhamster.com
 DOMAIN-SUFFIX,freexh.blog
 DOMAIN-SUFFIX,freexh.live
 DOMAIN-SUFFIX,netxh.blog
@@ -21,4 +22,3 @@ DOMAIN-SUFFIX,xhcdn.com
 DOMAIN-SUFFIX,xhnews.live
 DOMAIN-SUFFIX,xhpingcdn.com
 DOMAIN-SUFFIX,xhreal5.com
-DOMAIN-SUFFIX,collector.xhamster.com

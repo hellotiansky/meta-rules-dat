@@ -1,17 +1,17 @@
 # NAME: google-trust-services
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN: 11
 # DOMAIN-SUFFIX: 1
 # TOTAL: 12
-DOMAIN,publicca.googleapis.com
-DOMAIN,preprod-publicca.googleapis.com
-DOMAIN,clients1.google.com
-DOMAIN,pki.google.com
-DOMAIN,pki-goog.l.google.com
 DOMAIN,c.pki.goog
-DOMAIN,i.pki.goog
-DOMAIN,o.pki.goog
+DOMAIN,clients1.google.com
 DOMAIN,crl.pki.goog
 DOMAIN,crls.pki.goog
+DOMAIN,i.pki.goog
+DOMAIN,o.pki.goog
 DOMAIN,ocsp.pki.goog
+DOMAIN,pki-goog.l.google.com
+DOMAIN,pki.google.com
+DOMAIN,preprod-publicca.googleapis.com
+DOMAIN,publicca.googleapis.com
 DOMAIN-SUFFIX,pki.goog

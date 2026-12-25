@@ -1,8 +1,8 @@
 # NAME: piratebay
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
-DOMAIN-SUFFIX,pirates-forum.org
-DOMAIN-SUFFIX,torrindex.net
-DOMAIN-SUFFIX,thepiratebay.org
 DOMAIN-SUFFIX,apibay.org
+DOMAIN-SUFFIX,pirates-forum.org
+DOMAIN-SUFFIX,thepiratebay.org
+DOMAIN-SUFFIX,torrindex.net

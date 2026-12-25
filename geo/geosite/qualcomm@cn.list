@@ -1,10 +1,10 @@
 # NAME: qualcomm@cn
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
 DOMAIN-SUFFIX,gpsonextra.net
 DOMAIN-SUFFIX,izatcloud.net
 DOMAIN-SUFFIX,qceventscenter.com.cn
-DOMAIN-SUFFIX,qualcomm.cn
 DOMAIN-SUFFIX,qualcomm.cn.cdn.cloudflare.net
+DOMAIN-SUFFIX,qualcomm.cn
 DOMAIN-SUFFIX,xtracloud.cn

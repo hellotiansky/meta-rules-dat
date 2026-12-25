@@ -1,10 +1,9 @@
 # NAME: category-telemetry@cn
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 2
-# TOTAL: 5
+# DOMAIN-SUFFIX: 1
+# TOTAL: 4
 DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN,firebase-settings.crashlytics.com
 DOMAIN,update.crashlytics.com
-DOMAIN-SUFFIX,cloudflareinsights-cn.com
 DOMAIN-SUFFIX,cloudflareinsights-cn.com

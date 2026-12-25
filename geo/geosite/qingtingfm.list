@@ -1,13 +1,13 @@
 # NAME: qingtingfm
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
-DOMAIN-SUFFIX,qingting.fm
-DOMAIN-SUFFIX,qingtingfm.com
-DOMAIN-SUFFIX,qtfm.cn
 DOMAIN-SUFFIX,ad-cdn.qingting.fm
 DOMAIN-SUFFIX,ad-cdn.qtfm.cn
 DOMAIN-SUFFIX,ad.qingting.fm
 DOMAIN-SUFFIX,ad.qtfm.cn
 DOMAIN-SUFFIX,adlaunch.qingting.fm
 DOMAIN-SUFFIX,adlaunch.qtfm.cn
+DOMAIN-SUFFIX,qingting.fm
+DOMAIN-SUFFIX,qingtingfm.com
+DOMAIN-SUFFIX,qtfm.cn

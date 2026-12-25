@@ -1,5 +1,5 @@
 # NAME: category-ip-geo-detect@cn
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN: 10
 # DOMAIN-SUFFIX: 44
 # TOTAL: 54
@@ -53,7 +53,7 @@ DOMAIN-SUFFIX,ipw.cn
 DOMAIN-SUFFIX,myipinfo.cn
 DOMAIN-SUFFIX,pingip.cn
 DOMAIN-SUFFIX,seeip.cn
+DOMAIN-SUFFIX,testipv6.cn
 DOMAIN-SUFFIX,todetect.cn
 DOMAIN-SUFFIX,whatip.cn
 DOMAIN-SUFFIX,whatismyip.com.cn
-DOMAIN-SUFFIX,testipv6.cn

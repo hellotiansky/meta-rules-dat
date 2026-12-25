@@ -2,7 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "ip_cidr": "2a14:4c41::/32"
+      "ip_cidr": "2001:67c:2c1c::/48"
     }
   ]
 }

@@ -1,9 +1,9 @@
 # NAME: hinet-eca
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 5
 # TOTAL: 5
 DOMAIN-SUFFIX,eca.hinet.net
+DOMAIN-SUFFIX,gtlsca.nat.gov.tw
 DOMAIN-SUFFIX,pki.hinet.net
 DOMAIN-SUFFIX,publicca.hinet.net
 DOMAIN-SUFFIX,tls.hinet.net
-DOMAIN-SUFFIX,gtlsca.nat.gov.tw

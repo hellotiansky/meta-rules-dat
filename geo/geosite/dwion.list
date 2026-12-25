@@ -1,18 +1,18 @@
 # NAME: dwion
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN-SUFFIX: 14
 # TOTAL: 14
-DOMAIN-SUFFIX,fastcdn.com
-DOMAIN-SUFFIX,tlgslb.cn
+DOMAIN-SUFFIX,acadn.cn
+DOMAIN-SUFFIX,acadn.com
 DOMAIN-SUFFIX,bbbcdns.com
 DOMAIN-SUFFIX,dlgslb.cn
 DOMAIN-SUFFIX,dlgslb.net
 DOMAIN-SUFFIX,dwion.com
+DOMAIN-SUFFIX,fastcdn.com
+DOMAIN-SUFFIX,fastcdn.com.cn
 DOMAIN-SUFFIX,flxdns.cn
-DOMAIN-SUFFIX,acadn.cn
-DOMAIN-SUFFIX,acadn.com
 DOMAIN-SUFFIX,flxdns.com
 DOMAIN-SUFFIX,globalcdn.cn
 DOMAIN-SUFFIX,mcadn.cn
+DOMAIN-SUFFIX,tlgslb.cn
 DOMAIN-SUFFIX,tlgslb.com
-DOMAIN-SUFFIX,fastcdn.com.cn

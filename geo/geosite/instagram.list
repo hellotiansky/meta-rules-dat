@@ -1,5 +1,5 @@
 # NAME: instagram
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 74
 # TOTAL: 74
 DOMAIN-SUFFIX,achat-followers-instagram.com
@@ -10,6 +10,8 @@ DOMAIN-SUFFIX,bookstagram.com
 DOMAIN-SUFFIX,carstagram.com
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,chickstagram.com
+DOMAIN-SUFFIX,graph-fallback.instagram.com
+DOMAIN-SUFFIX,graph.instagram.com
 DOMAIN-SUFFIX,ig.me
 DOMAIN-SUFFIX,igcdn.com
 DOMAIN-SUFFIX,igsonar.com
@@ -68,11 +70,9 @@ DOMAIN-SUFFIX,intagrm.com
 DOMAIN-SUFFIX,intgram.com
 DOMAIN-SUFFIX,kingstagram.com
 DOMAIN-SUFFIX,lnstagram-help.com
-DOMAIN-SUFFIX,theinstagramhack.com
 DOMAIN-SUFFIX,oninstagram.com
 DOMAIN-SUFFIX,online-instagram.com
 DOMAIN-SUFFIX,onlineinstagram.com
+DOMAIN-SUFFIX,theinstagramhack.com
 DOMAIN-SUFFIX,web-instagram.net
 DOMAIN-SUFFIX,wwwinstagram.com
-DOMAIN-SUFFIX,graph.instagram.com
-DOMAIN-SUFFIX,graph-fallback.instagram.com

@@ -1,10 +1,10 @@
 # NAME: bahamut
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 3
 # TOTAL: 5
-DOMAIN,gamer2-cds.cdn.hinet.net
 DOMAIN,gamer-cds.cdn.hinet.net
+DOMAIN,gamer2-cds.cdn.hinet.net
 DOMAIN-SUFFIX,bahamut.akamaized.net
 DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,gamer.com.tw

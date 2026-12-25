@@ -1,5 +1,5 @@
 # NAME: litv
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN: 8
 # DOMAIN-SUFFIX: 3
 # TOTAL: 11
@@ -12,5 +12,5 @@ DOMAIN,ntdofifreepc-tgc.cdn.hinet.net
 DOMAIN,ntdofifreetv-tgc.cdn.hinet.net
 DOMAIN,ntdofifreevcpc-tgc.cdn.hinet.net
 DOMAIN-SUFFIX,litv.tv
-DOMAIN-SUFFIX,ofiii.com
 DOMAIN-SUFFIX,litvfreepc.akamaized.net
+DOMAIN-SUFFIX,ofiii.com

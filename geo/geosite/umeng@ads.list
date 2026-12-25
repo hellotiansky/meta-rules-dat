@@ -1,5 +1,5 @@
 # NAME: umeng@ads
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 22
 # TOTAL: 22
 DOMAIN-SUFFIX,aaid.umeng.com
@@ -14,8 +14,8 @@ DOMAIN-SUFFIX,ccs.umeng.com
 DOMAIN-SUFFIX,cnlogs.umeng.com
 DOMAIN-SUFFIX,cnlogs.umengcloud.com
 DOMAIN-SUFFIX,log.umtrack.com
-DOMAIN-SUFFIX,new-aaid.umeng.com
 DOMAIN-SUFFIX,new-aaid.umeng.com.gds.alibabadns.com
+DOMAIN-SUFFIX,new-aaid.umeng.com
 DOMAIN-SUFFIX,oc.umeng.com
 DOMAIN-SUFFIX,plbslog.umeng.com
 DOMAIN-SUFFIX,resolve.umeng.com

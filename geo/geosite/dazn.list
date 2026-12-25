@@ -1,9 +1,9 @@
 # NAME: dazn
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 8
 # TOTAL: 8
-DOMAIN-SUFFIX,dazn.com
 DOMAIN-SUFFIX,dazn-api.com
+DOMAIN-SUFFIX,dazn.com
 DOMAIN-SUFFIX,dazndn.com
 DOMAIN-SUFFIX,daznfeeds.com
 DOMAIN-SUFFIX,daznplayer.com

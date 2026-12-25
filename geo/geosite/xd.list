@@ -1,16 +1,16 @@
 # NAME: xd
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
 DOMAIN-SUFFIX,ro.com
-DOMAIN-SUFFIX,xd.cn
-DOMAIN-SUFFIX,xd.com
-DOMAIN-SUFFIX,xdcdn.net
-DOMAIN-SUFFIX,xindong.com
 DOMAIN-SUFFIX,tapapks.com
 DOMAIN-SUFFIX,tapimg.com
 DOMAIN-SUFFIX,tapimg.net
 DOMAIN-SUFFIX,taptap.cn
 DOMAIN-SUFFIX,taptap.com
-DOMAIN-SUFFIX,taptapdada.com
 DOMAIN-SUFFIX,taptap.io
+DOMAIN-SUFFIX,taptapdada.com
+DOMAIN-SUFFIX,xd.cn
+DOMAIN-SUFFIX,xd.com
+DOMAIN-SUFFIX,xdcdn.net
+DOMAIN-SUFFIX,xindong.com

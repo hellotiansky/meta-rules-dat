@@ -1,11 +1,9 @@
 # NAME: category-android-app-download
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:31
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 10
 # TOTAL: 11
 DOMAIN,apkmirror.disqus.com
-DOMAIN-SUFFIX,uptodown.com
-DOMAIN-SUFFIX,utdstc.com
 DOMAIN-SUFFIX,apkcombo.com
 DOMAIN-SUFFIX,apkmirror.com
 DOMAIN-SUFFIX,apkpure.com
@@ -13,4 +11,6 @@ DOMAIN-SUFFIX,apkpure.net
 DOMAIN-SUFFIX,apkpures.xyz
 DOMAIN-SUFFIX,cdnpure.com
 DOMAIN-SUFFIX,pureapk.com
+DOMAIN-SUFFIX,uptodown.com
+DOMAIN-SUFFIX,utdstc.com
 DOMAIN-SUFFIX,winudf.com

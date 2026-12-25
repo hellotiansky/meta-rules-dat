@@ -1,13 +1,11 @@
 # NAME: category-bank-jp
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 84
 # TOTAL: 84
-DOMAIN-SUFFIX,a-bank.jp
-DOMAIN-SUFFIX,smtb.jp
-DOMAIN-SUFFIX,sonybank.jp
 DOMAIN-SUFFIX,114bank.co.jp
 DOMAIN-SUFFIX,77bank.co.jp
 DOMAIN-SUFFIX,82bank.co.jp
+DOMAIN-SUFFIX,a-bank.jp
 DOMAIN-SUFFIX,akita-bank.co.jp
 DOMAIN-SUFFIX,aozorabank.co.jp
 DOMAIN-SUFFIX,ashikagabank.co.jp
@@ -73,6 +71,8 @@ DOMAIN-SUFFIX,shokochukin.co.jp
 DOMAIN-SUFFIX,shonai.co.jp
 DOMAIN-SUFFIX,smbc.co.jp
 DOMAIN-SUFFIX,smbctb.co.jp
+DOMAIN-SUFFIX,smtb.jp
+DOMAIN-SUFFIX,sonybank.jp
 DOMAIN-SUFFIX,surugabank.co.jp
 DOMAIN-SUFFIX,tajimabank.co.jp
 DOMAIN-SUFFIX,tochigibank.co.jp

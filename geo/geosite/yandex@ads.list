@@ -1,5 +1,5 @@
 # NAME: yandex@ads
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN: 16
 # DOMAIN-SUFFIX: 25
 # TOTAL: 41
@@ -22,8 +22,8 @@ DOMAIN,report.ap.yandex-net.ru
 DOMAIN-SUFFIX,adfox.ru
 DOMAIN-SUFFIX,adfox.yandex.ru
 DOMAIN-SUFFIX,admetrica.ru
-DOMAIN-SUFFIX,ads.yandex
 DOMAIN-SUFFIX,ads.yandex.ru
+DOMAIN-SUFFIX,ads.yandex
 DOMAIN-SUFFIX,adv.yandex.com
 DOMAIN-SUFFIX,adv.yandex.ru
 DOMAIN-SUFFIX,an.yandex.ru

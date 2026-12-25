@@ -1,9 +1,7 @@
 # NAME: thetimes
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
-DOMAIN-SUFFIX,thetimes.ie
-DOMAIN-SUFFIX,timesmembership.com
 DOMAIN-SUFFIX,driving.co.uk
 DOMAIN-SUFFIX,mytimesplus.co.uk
 DOMAIN-SUFFIX,sportswomanoftheyear.co.uk
@@ -11,3 +9,5 @@ DOMAIN-SUFFIX,sportswomenoftheyear.co.uk
 DOMAIN-SUFFIX,the-tls.co.uk
 DOMAIN-SUFFIX,thesundaytimes.co.uk
 DOMAIN-SUFFIX,thetimes.co.uk
+DOMAIN-SUFFIX,thetimes.ie
+DOMAIN-SUFFIX,timesmembership.com

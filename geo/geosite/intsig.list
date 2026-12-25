@@ -1,9 +1,9 @@
 # NAME: intsig
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN-SUFFIX: 5
 # TOTAL: 5
+DOMAIN-SUFFIX,camcard.com
+DOMAIN-SUFFIX,camscanner.com
 DOMAIN-SUFFIX,intsig.com
 DOMAIN-SUFFIX,intsig.net
-DOMAIN-SUFFIX,camscanner.com
-DOMAIN-SUFFIX,camcard.com
 DOMAIN-SUFFIX,qixin.com

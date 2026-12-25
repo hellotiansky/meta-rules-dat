@@ -1,5 +1,5 @@
 # NAME: bbc
-# UPDATED: 2026-12-24 08:27:54
+# UPDATED: 2026-12-25 08:46:30
 # DOMAIN: 15
 # DOMAIN-SUFFIX: 13
 # TOTAL: 28
@@ -20,14 +20,14 @@ DOMAIN,vs-hls-push-uk-live.akamaized.net
 DOMAIN,vs-hls-pushb-uk-live.akamaized.net
 DOMAIN-SUFFIX,bbc
 DOMAIN-SUFFIX,bbc-reporting-api.app
-DOMAIN-SUFFIX,bbcverticals.com
+DOMAIN-SUFFIX,bbc.co.uk
 DOMAIN-SUFFIX,bbc.com
 DOMAIN-SUFFIX,bbc.in
-DOMAIN-SUFFIX,bbcpersian.com
+DOMAIN-SUFFIX,bbc.mp-pxcdn.com
 DOMAIN-SUFFIX,bbc.net.uk
+DOMAIN-SUFFIX,bbcfmt.s.llnwi.net
 DOMAIN-SUFFIX,bbci.co.uk
 DOMAIN-SUFFIX,bbcmedia.co.uk
-DOMAIN-SUFFIX,bbc.mp-pxcdn.com
-DOMAIN-SUFFIX,bbc.co.uk
+DOMAIN-SUFFIX,bbcpersian.com
+DOMAIN-SUFFIX,bbcverticals.com
 DOMAIN-SUFFIX,bidi.net.uk
-DOMAIN-SUFFIX,bbcfmt.s.llnwi.net
