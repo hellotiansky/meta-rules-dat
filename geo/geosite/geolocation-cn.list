@@ -1,9 +1,9 @@
 # NAME: geolocation-cn
-# UPDATED: 2026-12-25 08:46:30
+# UPDATED: 2026-12-26 08:19:09
 # DOMAIN: 46
-# DOMAIN-SUFFIX: 8551
+# DOMAIN-SUFFIX: 8553
 # URL-REGEX: 3
-# TOTAL: 8600
+# TOTAL: 8602
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,ads3-normal-hl.zijieapi.com
 DOMAIN,ads3-normal.zijieapi.com
@@ -3286,6 +3286,7 @@ DOMAIN-SUFFIX,geekpark.net
 DOMAIN-SUFFIX,geektool.top
 DOMAIN-SUFFIX,geely.com
 DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,geevisit.com
 DOMAIN-SUFFIX,gefund.com.cn
 DOMAIN-SUFFIX,gei6.com
 DOMAIN-SUFFIX,geilicdn.com
@@ -3419,6 +3420,7 @@ DOMAIN-SUFFIX,grzq.com
 DOMAIN-SUFFIX,gsadds.com
 DOMAIN-SUFFIX,gsctyiptv.cn
 DOMAIN-SUFFIX,gseen.com
+DOMAIN-SUFFIX,gsensebot.com
 DOMAIN-SUFFIX,gsgh.cn
 DOMAIN-SUFFIX,gsjtyiptv.cn
 DOMAIN-SUFFIX,gslbdns.com

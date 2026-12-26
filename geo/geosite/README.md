@@ -1,6 +1,6 @@
 # GeoSite 规则列表
 
-> 自动生成于 2026-12-25 08:46:31  |  共 **2050** 个规则
+> 自动生成于 2026-12-26 08:19:09  |  共 **2052** 个规则
 
 ## 使用说明
 
@@ -340,6 +340,8 @@
 | `category-blog-cn` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-blog-cn.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-blog-cn.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-blog-cn.srs) |
 | `category-bourse-ir` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-bourse-ir.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-bourse-ir.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-bourse-ir.srs) |
 | `category-browser-!cn` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-browser-!cn.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-browser-!cn.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-browser-!cn.srs) |
+| `category-captcha` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-captcha.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-captcha.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-captcha.srs) |
+| `category-captcha@cn` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-captcha%40cn.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-captcha%40cn.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-captcha%40cn.srs) |
 | `category-cas` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-cas.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-cas.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-cas.srs) |
 | `category-cas@cn` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-cas%40cn.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-cas%40cn.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-cas%40cn.srs) |
 | `category-cdn-!cn` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-cdn-!cn.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-cdn-!cn.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/category-cdn-!cn.srs) |
