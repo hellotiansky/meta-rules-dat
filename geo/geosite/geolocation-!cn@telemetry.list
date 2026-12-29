@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn@telemetry
-# UPDATED: 2026-12-27 08:25:52
-# DOMAIN: 47
+# UPDATED: 2026-12-29 09:14:38
+# DOMAIN: 48
 # DOMAIN-SUFFIX: 41
-# TOTAL: 88
+# TOTAL: 89
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN,analytics.mobile.yandex.net
 DOMAIN,analytics.wildberries.ru
@@ -26,6 +26,7 @@ DOMAIN,mc.yango.com
 DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io

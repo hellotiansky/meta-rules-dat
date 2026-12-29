@@ -1,7 +1,7 @@
 # NAME: tracker
-# UPDATED: 2026-12-27 08:25:52
-# DOMAIN-SUFFIX: 242
-# TOTAL: 242
+# UPDATED: 2026-12-29 09:14:37
+# DOMAIN-SUFFIX: 241
+# TOTAL: 241
 DOMAIN-SUFFIX,004430.xyz
 DOMAIN-SUFFIX,1.tracker.eu.org
 DOMAIN-SUFFIX,1337.abcvg.info
@@ -39,6 +39,7 @@ DOMAIN-SUFFIX,discover.curiousfacts.blog
 DOMAIN-SUFFIX,dmhy.best
 DOMAIN-SUFFIX,dmhy.org
 DOMAIN-SUFFIX,eastgame.org
+DOMAIN-SUFFIX,edgev.duckdns.org
 DOMAIN-SUFFIX,et8.org
 DOMAIN-SUFFIX,evan.im
 DOMAIN-SUFFIX,exodus.desync.com
@@ -69,7 +70,6 @@ DOMAIN-SUFFIX,hdzone.me
 DOMAIN-SUFFIX,hhan.club
 DOMAIN-SUFFIX,hhanclub.net
 DOMAIN-SUFFIX,hhanclub.top
-DOMAIN-SUFFIX,hidden.torrentonline.cc
 DOMAIN-SUFFIX,hitpt.com
 DOMAIN-SUFFIX,ht.therarbg.to
 DOMAIN-SUFFIX,hudbt.hust.edu.cn
@@ -161,12 +161,12 @@ DOMAIN-SUFFIX,t1.torrentstream.org
 DOMAIN-SUFFIX,t2.itrus.su
 DOMAIN-SUFFIX,tju.pt
 DOMAIN-SUFFIX,tjupt.org
-DOMAIN-SUFFIX,torrent.tracker.durukanbal.com
 DOMAIN-SUFFIX,torrentleech.cc
 DOMAIN-SUFFIX,torrentleech.org
 DOMAIN-SUFFIX,torrentsmd.com
 DOMAIN-SUFFIX,totheglory.im
 DOMAIN-SUFFIX,tr.abiir.top
+DOMAIN-SUFFIX,tr.btube3.com
 DOMAIN-SUFFIX,tr.nyacat.pw
 DOMAIN-SUFFIX,tr3.ysagin.top
 DOMAIN-SUFFIX,tr4ck3r.duckdns.org
@@ -182,7 +182,6 @@ DOMAIN-SUFFIX,tracker.bunk.im
 DOMAIN-SUFFIX,tracker.cn.nyaa.net
 DOMAIN-SUFFIX,tracker.corpscorp.online
 DOMAIN-SUFFIX,tracker.cyberia.is
-DOMAIN-SUFFIX,tracker.dhitechnical.com
 DOMAIN-SUFFIX,tracker.dler.com
 DOMAIN-SUFFIX,tracker.dler.org
 DOMAIN-SUFFIX,tracker.ducks.party

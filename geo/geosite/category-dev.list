@@ -1,9 +1,9 @@
 # NAME: category-dev
-# UPDATED: 2026-12-27 08:25:52
-# DOMAIN: 92
+# UPDATED: 2026-12-29 09:14:38
+# DOMAIN: 72
 # DOMAIN-SUFFIX: 643
-# URL-REGEX: 1
-# TOTAL: 736
+# URL-REGEX: 2
+# TOTAL: 717
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
 DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
@@ -64,26 +64,6 @@ DOMAIN,p-events-delivery.akamaized.net
 DOMAIN,packages.microsoft.com
 DOMAIN,poshtestgallery.cloudapp.net
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
-DOMAIN,productionresultssa0.blob.core.windows.net
-DOMAIN,productionresultssa1.blob.core.windows.net
-DOMAIN,productionresultssa10.blob.core.windows.net
-DOMAIN,productionresultssa11.blob.core.windows.net
-DOMAIN,productionresultssa12.blob.core.windows.net
-DOMAIN,productionresultssa13.blob.core.windows.net
-DOMAIN,productionresultssa14.blob.core.windows.net
-DOMAIN,productionresultssa15.blob.core.windows.net
-DOMAIN,productionresultssa16.blob.core.windows.net
-DOMAIN,productionresultssa17.blob.core.windows.net
-DOMAIN,productionresultssa18.blob.core.windows.net
-DOMAIN,productionresultssa19.blob.core.windows.net
-DOMAIN,productionresultssa2.blob.core.windows.net
-DOMAIN,productionresultssa3.blob.core.windows.net
-DOMAIN,productionresultssa4.blob.core.windows.net
-DOMAIN,productionresultssa5.blob.core.windows.net
-DOMAIN,productionresultssa6.blob.core.windows.net
-DOMAIN,productionresultssa7.blob.core.windows.net
-DOMAIN,productionresultssa8.blob.core.windows.net
-DOMAIN,productionresultssa9.blob.core.windows.net
 DOMAIN,psg-int-centralus.cloudapp.net
 DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN,rink.hockeyapp.net
@@ -740,3 +720,4 @@ DOMAIN-SUFFIX,zeitworld.com
 DOMAIN-SUFFIX,ziglang.org
 DOMAIN-SUFFIX,zsh.org
 URL-REGEX,+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
+URL-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$

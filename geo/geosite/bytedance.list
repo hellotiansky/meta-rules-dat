@@ -1,8 +1,8 @@
 # NAME: bytedance
-# UPDATED: 2026-12-27 08:25:52
+# UPDATED: 2026-12-29 09:14:37
 # DOMAIN: 21
-# DOMAIN-SUFFIX: 928
-# TOTAL: 949
+# DOMAIN-SUFFIX: 930
+# TOTAL: 951
 DOMAIN,ads3-normal-hl.zijieapi.com
 DOMAIN,ads3-normal.zijieapi.com
 DOMAIN,ads5-normal-hl.zijieapi.com
@@ -247,7 +247,9 @@ DOMAIN-SUFFIX,cache4ever.com
 DOMAIN-SUFFIX,cache666.com
 DOMAIN-SUFFIX,capcut.cn
 DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutcdn-us.com
+DOMAIN-SUFFIX,capcutstatic.com
 DOMAIN-SUFFIX,cdnbuild.com
 DOMAIN-SUFFIX,cdnbuild.net
 DOMAIN-SUFFIX,cdndns1.com
