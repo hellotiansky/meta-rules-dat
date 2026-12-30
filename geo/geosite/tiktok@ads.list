@@ -1,5 +1,7 @@
 # NAME: tiktok@ads
-# UPDATED: 2026-12-29 09:14:37
-# DOMAIN-SUFFIX: 1
-# TOTAL: 1
-DOMAIN-SUFFIX,analytics.tiktok.com
+# UPDATED: 2026-12-30 09:05:12
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com

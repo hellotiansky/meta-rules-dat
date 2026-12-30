@@ -1,14 +1,18 @@
 # NAME: bytedance@!cn
-# UPDATED: 2026-12-29 09:14:38
+# UPDATED: 2026-12-30 09:05:12
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 50
-# TOTAL: 56
+# DOMAIN-SUFFIX: 54
+# TOTAL: 60
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,bytedapm.com
 DOMAIN-SUFFIX,byteglb.com

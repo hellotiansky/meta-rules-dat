@@ -1,9 +1,9 @@
 # NAME: google
-# UPDATED: 2026-12-29 09:14:37
+# UPDATED: 2026-12-30 09:05:12
 # DOMAIN: 125
-# DOMAIN-SUFFIX: 858
+# DOMAIN-SUFFIX: 859
 # URL-REGEX: 2
-# TOTAL: 985
+# TOTAL: 986
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
 DOMAIN,admob-cn.com
@@ -381,6 +381,7 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as

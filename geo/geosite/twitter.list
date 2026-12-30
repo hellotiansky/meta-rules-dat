@@ -1,8 +1,9 @@
 # NAME: twitter
-# UPDATED: 2026-12-29 09:14:37
-# DOMAIN: 1
+# UPDATED: 2026-12-30 09:05:12
+# DOMAIN: 2
 # DOMAIN-SUFFIX: 24
-# TOTAL: 25
+# TOTAL: 26
+DOMAIN,ads-api.twitter.com
 DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com

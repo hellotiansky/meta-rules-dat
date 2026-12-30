@@ -1,15 +1,14 @@
 # NAME: geolocation-!cn@telemetry
-# UPDATED: 2026-12-29 09:14:38
+# UPDATED: 2026-12-30 09:05:12
 # DOMAIN: 48
-# DOMAIN-SUFFIX: 41
-# TOTAL: 89
+# DOMAIN-SUFFIX: 43
+# TOTAL: 91
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN,analytics.mobile.yandex.net
 DOMAIN,analytics.wildberries.ru
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,disney.my.sentry.io
 DOMAIN,firebaselogging-pa.googleapis.com
@@ -17,7 +16,6 @@ DOMAIN,firebaselogging.googleapis.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,incoming-telemetry.thunderbird.net
 DOMAIN,incoming.telemetry.mozilla.org
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,log.strm.yandex.ru
 DOMAIN,marketplace-sentry.wb.ru
 DOMAIN,mc.yandex.com
@@ -50,11 +48,16 @@ DOMAIN,stats.dev.telega.info
 DOMAIN,stats.rustore.ru
 DOMAIN,stats.telega.info
 DOMAIN,stats.vk-portal.net
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN,web-analytics.wildberries.ru
 DOMAIN-SUFFIX,adobestats.io
 DOMAIN-SUFFIX,akstat.io
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
+DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,appmetrica.yandex.com
@@ -73,7 +76,6 @@ DOMAIN-SUFFIX,counter.yandex.ru
 DOMAIN-SUFFIX,data.microsoft.com
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN-SUFFIX,insights-collector.gog.com
 DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
 DOMAIN-SUFFIX,log.dzen.ru

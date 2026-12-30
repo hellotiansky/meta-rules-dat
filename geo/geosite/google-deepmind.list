@@ -1,8 +1,8 @@
 # NAME: google-deepmind
-# UPDATED: 2026-12-29 09:14:37
+# UPDATED: 2026-12-30 09:05:12
 # DOMAIN: 32
-# DOMAIN-SUFFIX: 31
-# TOTAL: 63
+# DOMAIN-SUFFIX: 32
+# TOTAL: 64
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
 DOMAIN,aicode.googleapis.com
@@ -53,6 +53,7 @@ DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,labs.google
