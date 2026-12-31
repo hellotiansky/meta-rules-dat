@@ -1,9 +1,9 @@
 # NAME: category-ai-!cn
-# UPDATED: 2026-12-30 09:05:12
+# UPDATED: 2026-12-31 09:03:30
 # DOMAIN: 55
-# DOMAIN-SUFFIX: 201
+# DOMAIN-SUFFIX: 202
 # URL-REGEX: 1
-# TOTAL: 257
+# TOTAL: 258
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
 DOMAIN,aicode.googleapis.com
@@ -256,6 +256,7 @@ DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com

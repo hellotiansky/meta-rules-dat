@@ -1,9 +1,9 @@
 # NAME: category-companies
-# UPDATED: 2026-12-30 09:05:12
+# UPDATED: 2026-12-31 09:03:30
 # DOMAIN: 641
-# DOMAIN-SUFFIX: 7625
+# DOMAIN-SUFFIX: 7627
 # URL-REGEX: 7
-# TOTAL: 8273
+# TOTAL: 8275
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,2mdn-cn.net
@@ -857,6 +857,7 @@ DOMAIN-SUFFIX,ads.yandex.ru
 DOMAIN-SUFFIX,ads.yandex
 DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN-SUFFIX,adsadvisor.io
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -4232,6 +4233,7 @@ DOMAIN-SUFFIX,googleearth.com
 DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,googlefinland.com
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googleoptimize-cn.com

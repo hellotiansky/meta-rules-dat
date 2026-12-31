@@ -1,9 +1,9 @@
 # NAME: category-ads-all@ads
-# UPDATED: 2026-12-30 09:05:12
+# UPDATED: 2026-12-31 09:03:30
 # DOMAIN: 162
-# DOMAIN-SUFFIX: 627
+# DOMAIN-SUFFIX: 628
 # URL-REGEX: 1
-# TOTAL: 790
+# TOTAL: 791
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,ad-channel.diwodiwo.xyz
@@ -269,6 +269,7 @@ DOMAIN-SUFFIX,ads.yandex.ru
 DOMAIN-SUFFIX,ads.yandex
 DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN-SUFFIX,adsadvisor.io
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adscdn.baidu.com
 DOMAIN-SUFFIX,adsclick.qq.com
 DOMAIN-SUFFIX,adse.wsa.ximalaya.com
