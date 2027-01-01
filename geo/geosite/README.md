@@ -1,6 +1,6 @@
 # GeoSite 规则列表
 
-> 自动生成于 2026-12-31 09:03:31  |  共 **2065** 个规则
+> 自动生成于 2027-01-01 09:27:37  |  共 **2068** 个规则
 
 ## 使用说明
 
@@ -1112,6 +1112,7 @@
 | `kindle` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kindle.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kindle.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kindle.srs) |
 | `kindle4rss` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kindle4rss.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kindle4rss.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kindle4rss.srs) |
 | `kindle@cn` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kindle%40cn.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kindle%40cn.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kindle%40cn.srs) |
+| `kingdee` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kingdee.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kingdee.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kingdee.srs) |
 | `kingkonglive` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kingkonglive.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kingkonglive.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kingkonglive.srs) |
 | `kingsoft` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kingsoft.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kingsoft.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kingsoft.srs) |
 | `kinopoisk` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kinopoisk.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kinopoisk.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/kinopoisk.srs) |
@@ -1349,6 +1350,7 @@
 | `nexo` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nexo.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nexo.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nexo.srs) |
 | `nexon` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nexon.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nexon.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nexon.srs) |
 | `nexusmods` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nexusmods.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nexusmods.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nexusmods.srs) |
+| `nfnews` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nfnews.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nfnews.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nfnews.srs) |
 | `nga` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nga.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nga.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nga.srs) |
 | `nginx` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nginx.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nginx.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/nginx.srs) |
 | `ngrok` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/ngrok.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/ngrok.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/ngrok.srs) |
@@ -2008,6 +2010,7 @@
 | `ximalaya@ads` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/ximalaya%40ads.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/ximalaya%40ads.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/ximalaya%40ads.srs) |
 | `xingkongwuxianmedia` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xingkongwuxianmedia.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xingkongwuxianmedia.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xingkongwuxianmedia.srs) |
 | `xingrz` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xingrz.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xingrz.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xingrz.srs) |
+| `xinhua` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xinhua.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xinhua.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xinhua.srs) |
 | `xnxx` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xnxx.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xnxx.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xnxx.srs) |
 | `xtom` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xtom.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xtom.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xtom.srs) |
 | `xueersi` | [list](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xueersi.list) | [json](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xueersi.json) | [srs](https://github.com/hellotiansky/meta-rules-dat/blob/sing/geo/geosite/xueersi.srs) |

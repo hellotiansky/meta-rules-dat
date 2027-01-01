@@ -1,8 +1,8 @@
 # NAME: category-cn-expat@!cn
-# UPDATED: 2026-12-31 09:03:30
+# UPDATED: 2027-01-01 09:27:37
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 383
-# TOTAL: 392
+# DOMAIN-SUFFIX: 384
+# TOTAL: 393
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,community.oneplus.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
@@ -393,5 +393,6 @@ DOMAIN-SUFFIX,vivoglobal.com
 DOMAIN-SUFFIX,webnovel.com
 DOMAIN-SUFFIX,wetv.vip
 DOMAIN-SUFFIX,wetvinfo.com
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,youku.tv
 DOMAIN-SUFFIX,youkuplay.com
